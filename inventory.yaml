@@ -1,0 +1,24 @@
+﻿devices:
+  - name: R1-CORE
+    host: 127.0.0.1
+    port: 2201
+    username: admin
+    password: admin123
+    device_type: linux
+    intended_config: intended_configs/R1-CORE.cfg
+
+  - name: R2-MUC
+    host: 127.0.0.1
+    port: 2202
+    username: admin
+    password: admin123
+    device_type: linux
+    intended_config: intended_configs/R2-MUC.cfg
+
+  - name: R3-BER
+    host: 127.0.0.1
+    port: 2203
+    username: admin
+    password: admin123
+    device_type: linux
+    intended_config: intended_configs/R3-BER.cfg

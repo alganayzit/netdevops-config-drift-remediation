@@ -1,0 +1,40 @@
+services:
+  r1-core:
+    build: .
+    container_name: R1-CORE
+    hostname: R1-CORE
+    privileged: true
+    ports:
+      - "2201:22"
+    networks:
+      mgmt_net:
+        ipv4_address: 172.25.0.11
+
+  r2-muc:
+    build: .
+    container_name: R2-MUC
+    hostname: R2-MUC
+    privileged: true
+    ports:
+      - "2202:22"
+    networks:
+      mgmt_net:
+        ipv4_address: 172.25.0.12
+
+  r3-ber:
+    build: .
+    container_name: R3-BER
+    hostname: R3-BER
+    privileged: true
+    ports:
+      - "2203:22"
+    networks:
+      mgmt_net:
+        ipv4_address: 172.25.0.13
+
+networks:
+  mgmt_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.25.0.0/24
